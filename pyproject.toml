@@ -1,0 +1,7 @@
+[project]
+name = "sglang-notes"
+version = "0.1.0"
+description = "Zero-to-SGLang 学习打卡笔记"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["sglang", "openai"]
