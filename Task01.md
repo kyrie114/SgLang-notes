@@ -4,7 +4,7 @@
 
 ## 实验环境
 
-- 系统为 Linux，显卡为 NVIDIA RTX 5080 16 GB，驱动 610.57.01，支持 CUDA 13.3。
+- 系统为 Windows + WSL2，显卡为 NVIDIA RTX 5080 16 GB，驱动 610.57.01，支持 CUDA 13.3。
 - 驱动 CUDA ≥ 13.0，直接走 CUDA 13 安装路线，不需要 CUDA 12 的 force-reinstall 三件套。
 - Python 3.12（项目内 `.venv`），sglang 1.0.0，torch 2.14.1+cu130，openai 2.8.0。
 - 模型为 Qwen3-0.6B，权重已提前下载到本地 `models/Qwen3-0.6B`（约 1.5 GB），启动时不需要再走 Hugging Face 下载。
