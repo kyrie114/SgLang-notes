@@ -9,6 +9,7 @@ SGLang 学习打卡记录：从零开始部署、推理，最终 build 自己的
 | 任务 | 笔记 | 实践代码 | 状态 |
 | --- | --- | --- | --- |
 | Task 1 | [本地 GPU 部署 SGLang 并跑通第一个请求](Task01.md) | [code/chat.py](code/chat.py) | ✅ 已完成 |
+| Task 2 | [从 0 开始理解推理（Part I 基础概念）](Task02.md) | [code/inference_analysis.py](code/inference_analysis.py) | ✅ 已完成 |
 
 ## 仓库结构
 
@@ -16,9 +17,11 @@ SGLang 学习打卡记录：从零开始部署、推理，最终 build 自己的
 .
 ├── README.md          # 本文件：进度表
 ├── Task01.md          # 每课一篇打卡笔记
+├── Task02.md
 ├── code/              # 每课的实践代码
-│   ├── chat.py         # Python 对话客户端
-│   └── start_server.sh # 启动 SGLang server 的脚本
+│   ├── chat.py            # Python 对话客户端
+│   ├── start_server.sh    # 启动 SGLang server 的脚本
+│   └── inference_analysis.py # KV Cache / Roofline 性能分析
 ├── images/            # 笔记截图
 ├── models/             # 模型权重（git 忽略，不入库）
 └── .venv/             # 项目虚拟环境（git 忽略）
