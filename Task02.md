@@ -77,6 +77,8 @@ E 的生命周期就三步：训练前从一个小的随机分布里初始化（
 
 请求进来先被调度到某张卡上，然后走两个阶段：
 
+![一个 token 的生命周期](images/token生命周期.png)
+
 - **Prefill**：整段 prompt 一次性前向，所有输入 token 并行算完，建好初始 KV Cache，顺带吐出第一个输出 token。
 - **Decode**：之后逐个生成，每步只喂上一个 token，读一遍 KV Cache 算出下一个，再把新 token 的 KV 追加进去，直到遇到结束符或长度上限。
 
