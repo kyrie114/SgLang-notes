@@ -17,3 +17,6 @@ models/
 
 # Agent config (do not commit)
 .atomcode/
+
+# Reference source code clones (for code reading, do not commit)
+.ref/

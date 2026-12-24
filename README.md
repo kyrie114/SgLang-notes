@@ -11,7 +11,8 @@ SGLang 学习打卡记录：从零开始部署、推理，最终 build 自己的
 | Task 1 | [本地 GPU 部署 SGLang 并跑通第一个请求](Task01.md) | [code/chat.py](code/chat.py) | ✅ 已完成 |
 | Task 2 | [从 0 开始理解推理（Part I 基础概念）](Task02.md) | [code/inference_analysis.py](code/inference_analysis.py) | ✅ 已完成 |
 | Task 3 | [GPU 入门（架构、SIMT、内存层次）](Task03.md) | — | ✅ 已完成 |
-| Task 4 | [mini-sglang：推理引擎长什么样（Part II 第 1 章）](Task04.md) | — | 待审核 |
+| Task 4 | [mini-sglang：推理引擎长什么样（Part II 第 1 章）](Task04.md) | — | ✅ 已完成 |
+| Task 5 | [一个请求的旅程：概念 + 代码走读（Part II 第 2 章）](Task05.md) | — | 待审核 |
 
 ## 仓库结构
 
